@@ -5,8 +5,8 @@ Welcome to the shake wiki!
  const s = new shake({
    threshold: 10,  // 速度`
    timeout: 1000,  // 2次时间间隔`
- }, () => {
-       alert(0);
+ }, () => {  //  摇一摇后回调函数
+     alert(0);
  });`
  s.start();
 ```
